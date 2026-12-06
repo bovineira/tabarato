@@ -56,26 +56,19 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  if (env.inApp && env.isIOS) showHint();
+  if (env.inApp) showHint();
   const y = document.querySelector("[data-year]");
   if (y) y.textContent = new Date().getFullYear();
 });
 
 function showHint() {
   try { if (sessionStorage.getItem("tb_inapp_hint_dismissed")) return; } catch (e) {}
-  const bar = document.createElement("div");
-  bar.className = "inapp-hint";
-  bar.innerHTML = "<p>Se o grupo não abrir, toque em <strong>⋯</strong> (ou no ícone de compartilhar) aqui em cima e escolha <strong>“Abrir no navegador”</strong>.</p>";
-  const btn = document.createElement("button");
-  btn.type = "button";
-  btn.setAttribute("aria-label", "Fechar aviso");
-  btn.textContent = "×";
-  btn.addEventListener("click", () => {
+  const bar = document.getElementById("hint");
+  if (!bar) return;
+  bar.classList.add("show");
+  const btn = bar.querySelector("button");
+  if (btn) btn.addEventListener("click", () => {
     bar.classList.remove("show");
-    setTimeout(() => bar.remove(), 300);
     try { sessionStorage.setItem("tb_inapp_hint_dismissed", "1"); } catch (e) {}
   });
-  bar.appendChild(btn);
-  document.body.appendChild(bar);
-  requestAnimationFrame(() => requestAnimationFrame(() => bar.classList.add("show")));
 }

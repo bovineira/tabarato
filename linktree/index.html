@@ -1,74 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#1AA3DB" />
-  <title>TáBarato | Escolha seu grupo</title>
-  <meta name="description" content="Entre no grupo TáBarato: ofertas de TCG ou promoções gerais todos os dias, de graça no WhatsApp." />
-  <meta name="robots" content="noindex" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="TáBarato | Escolha seu grupo" />
-  <meta property="og:description" content="Ofertas de TCG ou promoções gerais todos os dias, de graça no WhatsApp." />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>TáBarato | Escolha seu grupo</title>
+<meta name="description" content="Ofertas todos os dias, direto no seu WhatsApp. Escolha o grupo do TáBarato." />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#1b1442" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F5C542'/%3E%3Ccircle cx='32' cy='32' r='23' fill='%23E2A91F'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%231b1442'%3E$%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23F6C945'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%238FA4B8' stroke='%23fff' stroke-width='1.5'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='bold' font-size='14' text-anchor='middle' fill='%23fff'%3E$%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/linktree/styles.css" />
+
+<link rel="stylesheet" href="/linktree/styles.css" />
 </head>
 <body>
-  <main class="page">
-    <div class="coins" aria-hidden="true"></div>
+<main>
 
-    <div class="inner">
-      <div class="logo" aria-label="TáBarato">
-        <svg class="logo__coin" viewBox="0 0 64 64" aria-hidden="true">
-          <circle cx="32" cy="32" r="30" fill="#F6C945"/>
-          <circle cx="32" cy="32" r="21" fill="#8FA4B8" stroke="#fff" stroke-width="3"/>
-          <text x="32" y="42" font-family="Montserrat, Arial" font-weight="800" font-size="28" text-anchor="middle" fill="#fff">$</text>
+  <!-- LOGO: moeda com etiqueta de preço + wordmark -->
+  <header class="brand">
+    <svg class="brand__mark" viewBox="0 0 96 96" aria-hidden="true">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset=".55" stop-color="#f5c542"/><stop offset="1" stop-color="#d99a12"/></linearGradient>
+      </defs>
+      <circle cx="48" cy="48" r="44" fill="url(#g1)"/>
+      <circle cx="48" cy="48" r="35" fill="none" stroke="#b97d06" stroke-width="2.5" stroke-dasharray="2 5" opacity=".7"/>
+      <!-- etiqueta -->
+      <path d="M30 34h26l14 14-14 14H30a4 4 0 0 1-4-4V38a4 4 0 0 1 4-4Z" fill="#1b1442"/>
+      <circle cx="58" cy="48" r="3.4" fill="#f5c542"/>
+      <text x="40" y="56" font-family="Baloo 2, Arial Black, sans-serif" font-weight="800" font-size="24" text-anchor="middle" fill="#f5c542">$</text>
+      <ellipse cx="34" cy="22" rx="13" ry="6" fill="#fff" opacity=".35" transform="rotate(-25 34 22)"/>
+    </svg>
+    <div class="brand__word"><span class="ta">tá</span>Barato</div>
+    <div class="brand__tag">ofertas garimpadas todo dia</div>
+  </header>
+
+  <h1>Escolha o seu <em>grupo</em></h1>
+  <p class="lead">Ofertas todos os dias, <b>direto no seu WhatsApp.</b></p>
+
+  <div class="live"><i></i>Vagas abertas agora</div>
+
+  <nav class="links" aria-label="Grupos do TáBarato">
+
+    <!-- ===== BOTÃO TCG ===== -->
+    <div class="tcg-wrap">
+    <a class="btn btn--tcg" data-group="tcg" href="https://chat.whatsapp.com/F7fVa3XjYRlJp2eaUay5Cl?s=cl&amp;p=i&amp;iam=2" target="_blank" rel="noopener">
+      <!-- fantasma (corpo, atrás do botão) -->
+      <svg class="ghost" viewBox="0 0 120 92" aria-hidden="true">
+        <defs>
+          <radialGradient id="gb" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#8a5cf0"/><stop offset="1" stop-color="#4b23a6"/></radialGradient>
+        </defs>
+        <!-- chamas no topo da cabeça -->
+        <path d="M34 26c-2-12 6-20 10-22-1 7 3 9 6 12 2-7 8-12 14-14-2 6 0 9 4 12 3-5 9-7 14-7-4 5-3 10-1 14" fill="url(#gb)"/>
+        <path d="M18 92V56c0-26 19-42 42-42s42 16 42 42v36Z" fill="url(#gb)"/>
+        <!-- bochechas -->
+        <ellipse cx="34" cy="70" rx="7" ry="4" fill="#ff7fc8" opacity=".35"/>
+        <ellipse cx="86" cy="70" rx="7" ry="4" fill="#ff7fc8" opacity=".35"/>
+        <!-- olhos dourados -->
+        <g class="eye"><ellipse cx="45" cy="56" rx="8" ry="10" fill="#fff"/><ellipse cx="47" cy="58" rx="4.5" ry="6" fill="#f5c542"/><circle cx="48" cy="56" r="1.8" fill="#fff"/></g>
+        <g class="eye"><ellipse cx="75" cy="56" rx="8" ry="10" fill="#fff"/><ellipse cx="77" cy="58" rx="4.5" ry="6" fill="#f5c542"/><circle cx="78" cy="56" r="1.8" fill="#fff"/></g>
+        <!-- sorriso -->
+        <path d="M50 74q10 8 20 0" fill="none" stroke="#25105e" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <!-- mãozinhas segurando a borda (na frente do botão) -->
+      <svg class="hands" viewBox="0 0 120 30" aria-hidden="true">
+        <g fill="#7347dd" stroke="#3b1890" stroke-width="1.5">
+          <path d="M16 18c0-7 5-12 11-12s10 4 10 10v8H16Z"/>
+          <path d="M83 16c0-6 4-10 10-10s11 5 11 12v6H83Z"/>
+        </g>
+        <g stroke="#3b1890" stroke-width="1.5" stroke-linecap="round">
+          <path d="M23 17v7M30 16v8M90 16v8M97 17v7"/>
+        </g>
+      </svg>
+
+      <span class="btn__ico">
+        <!-- bola de captura do TáBarato (original): metade roxa, faixa dourada, botão com $ -->
+        <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" fill="#fff"/>
+          <path d="M3 24a21 21 0 0 1 42 0Z" fill="#9b74ff"/>
+          <path d="M3 24a21 21 0 0 1 42 0" fill="none" stroke="#1b1442" stroke-width="0"/>
+          <rect x="3" y="21.5" width="42" height="5" fill="#f5c542"/>
+          <circle cx="24" cy="24" r="21" fill="none" stroke="#1b1442" stroke-width="3"/>
+          <circle cx="24" cy="24" r="8" fill="#fff" stroke="#1b1442" stroke-width="3"/>
+          <text x="24" y="28.5" font-family="Baloo 2, Arial Black, sans-serif" font-weight="800" font-size="12" text-anchor="middle" fill="#6b3fd4">$</text>
+          <ellipse cx="15" cy="13" rx="5" ry="2.6" fill="#fff" opacity=".5" transform="rotate(-30 15 13)"/>
         </svg>
-        <span class="logo__txt">tá<b>Barato</b></span>
-      </div>
-
-      <h1 class="title">Escolha o seu <span class="hl">grupo</span></h1>
-      <p class="sub">Ofertas todos os dias, <strong>direto no seu WhatsApp</strong>.</p>
-
-      <div class="card">
-        <div class="card__head">
-          <span class="live"><i></i>Vagas abertas agora</span>
-        </div>
-        <div class="card__body">
-          <a class="cta cta--tcg" data-group="tcg" href="https://chat.whatsapp.com/F7fVa3XjYRlJp2eaUay5Cl?s=cl&amp;p=i&amp;iam=2" target="_blank" rel="noopener">
-            <span class="cta__ico"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 28l7.1-1.86a12 12 0 0 0 4.94 1.06h.01C22.68 27.2 28 21.8 28 15.16 28 8.5 22.7 3 16.04 3Zm0 21.9h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-4.2 1.1 1.12-4.1-.24-.38a9.9 9.9 0 0 1-1.52-5.27c0-5.5 4.47-9.97 9.98-9.97 2.66 0 5.16 1.04 7.04 2.92a9.9 9.9 0 0 1 2.92 7.06c0 5.5-4.48 9.97-9.99 9.97Zm5.47-7.46c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.7.23 1.35.2 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg></span>
-            <span class="cta__txt">
-              <b>TáBarato TCG</b>
-              <small>Ofertas de TCG · 100% grátis</small>
-            </span>
-            <svg class="cta__arrow" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M7 6l6 6-6 6M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span class="cta__shine" aria-hidden="true"></span>
-          </a>
-
-          <a class="cta" data-group="geral" href="https://chat.whatsapp.com/BzjhNHrSgan8xgBHywy1Lc?s=cl&amp;p=i&amp;iam=2" target="_blank" rel="noopener">
-            <span class="cta__ico"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 28l7.1-1.86a12 12 0 0 0 4.94 1.06h.01C22.68 27.2 28 21.8 28 15.16 28 8.5 22.7 3 16.04 3Zm0 21.9h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-4.2 1.1 1.12-4.1-.24-.38a9.9 9.9 0 0 1-1.52-5.27c0-5.5 4.47-9.97 9.98-9.97 2.66 0 5.16 1.04 7.04 2.92a9.9 9.9 0 0 1 2.92 7.06c0 5.5-4.48 9.97-9.99 9.97Zm5.47-7.46c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.7.23 1.35.2 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg></span>
-            <span class="cta__txt">
-              <b>Grupo de Ofertas</b>
-              <small>Promoções gerais · 100% grátis</small>
-            </span>
-            <svg class="cta__arrow" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M7 6l6 6-6 6M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span class="cta__shine" aria-hidden="true"></span>
-          </a>
-
-          <p class="warn" role="alert">
-            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 4 22 20H2L12 4Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 10v4.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.2" fill="currentColor"/></svg>
-            <span>Grupo vira <b>pago a qualquer momento</b></span>
-          </p>
-        </div>
-      </div>
-
-      <p class="foot">© <span data-year>2026</span> TáBarato. Reunimos ofertas de terceiros; confira sempre o preço e o vendedor antes de comprar.</p>
+      </span>
+      <span class="btn__txt">
+        <b>TáBarato TCG</b>
+        <small>Ofertas de TCG · 100% grátis</small>
+      </span>
+      <span class="btn__go" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M9 5l7 7-7 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
     </div>
-  </main>
-  <script src="/linktree/script.js" defer></script>
+
+    <!-- ===== BOTÃO OFERTAS GERAIS ===== -->
+    <a class="btn btn--wa" data-group="geral" href="https://chat.whatsapp.com/BzjhNHrSgan8xgBHywy1Lc?s=cl&amp;p=i&amp;iam=2" target="_blank" rel="noopener">
+      <span class="btn__ico">
+        <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 28l7.1-1.86a12 12 0 0 0 4.94 1.06h.01C22.68 27.2 28 21.8 28 15.16 28 8.5 22.7 3 16.04 3Zm0 21.9h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-4.2 1.1 1.12-4.1-.24-.38a9.9 9.9 0 0 1-1.52-5.27c0-5.5 4.47-9.97 9.98-9.97 2.66 0 5.16 1.04 7.04 2.92a9.9 9.9 0 0 1 2.92 7.06c0 5.5-4.48 9.97-9.99 9.97Zm5.47-7.46c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.7.23 1.35.2 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+      </span>
+      <span class="btn__txt">
+        <b>Grupo de Ofertas</b>
+        <small>Promoções gerais · 100% grátis</small>
+      </span>
+      <span class="btn__go" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M9 5l7 7-7 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
+  </nav>
+
+  <p class="warn" role="note">
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 4 22 20H2L12 4Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 10v4.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.2" fill="currentColor"/></svg>
+    <span>Grupo vira <b>pago a qualquer momento</b></span>
+  </p>
+
+  <footer>© <span data-year>2026</span> TáBarato. Reunimos ofertas de terceiros; confira sempre o preço e o vendedor antes de comprar.</footer>
+</main>
+
+<div class="hint" id="hint" role="status">
+  <span>Se o grupo não abrir, toque em <b>⋯</b> (ou em compartilhar) aqui em cima e escolha <b>“Abrir no navegador”</b>.</span>
+  <button type="button" aria-label="Fechar" >×</button>
+</div>
+
+<script src="/linktree/script.js" defer></script>
 </body>
 </html>
