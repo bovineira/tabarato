@@ -72,3 +72,24 @@ function showHint() {
     try { sessionStorage.setItem("tb_inapp_hint_dismissed", "1"); } catch (e) {}
   });
 }
+
+/* =========================================================
+   Origem dos leads (Disparai): cada clique no botão de um grupo é avisado
+   ao servidor do Disparai com a origem (?o=tiktok|instagram|youtube na URL
+   da bio; o Instagram já manda utm_source=ig sozinho) e o código do
+   convite. Quando a pessoa entra no grupo, o Disparai liga a entrada ao
+   clique e diz de qual rede ela veio. Não muda nada pra quem clica.
+   ========================================================= */
+(function () {
+  var API = "https://disparai.tail935269.ts.net/c";
+  var p = new URLSearchParams(location.search);
+  var origem = p.get("o") || p.get("utm_source") || "";
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("[data-group]");
+    if (!a) return;
+    var m = (a.getAttribute("href") || "").match(/chat\.whatsapp\.com\/([A-Za-z0-9]+)/);
+    var body = JSON.stringify({ o: origem, g: m ? m[1] : "" });
+    try { if (!navigator.sendBeacon(API, body)) throw 0; }
+    catch (e) { try { fetch(API, { method: "POST", body: body, keepalive: true, mode: "no-cors" }); } catch (e2) {} }
+  }, true);
+})();
