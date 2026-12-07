@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/painel", "destination": "https://disparai.tail935269.ts.net/login", "permanent": false },
+    { "source": "/painel/:path*", "destination": "https://disparai.tail935269.ts.net/login", "permanent": false }
+  ]
+}
