@@ -105,3 +105,94 @@ footer{margin-top:32px; text-align:center; font-size:12.5px; line-height:1.5; co
 @keyframes peek{0%,100%{transform:translateY(10px) rotate(-2deg)}45%,70%{transform:translateY(0) rotate(2deg)}}
 .btn--tcg .btn__ico--logo{background:none; padding:0; overflow:hidden; border-radius:50%; box-shadow:0 0 0 3px rgba(245,197,66,.8)}
 .btn__ico--logo img{width:100%; height:100%; object-fit:cover; display:block}
+
+/* ---------- foco no TCG (13/12/2026) ---------- */
+.btn--tcg{min-height:104px; padding:18px 20px 18px 16px}
+.btn--tcg .btn__ico{width:68px; height:68px}
+.btn--tcg .btn__txt b{font-size:27px}
+.btn--tcg .btn__txt small{font-size:13px}
+.btn--tcg .btn__go{width:40px; height:40px; background:rgba(255,255,255,.22)}
+/* grupo de ofertas gerais: link pequeno e discreto, lá embaixo */
+.mini{display:flex; align-items:center; justify-content:center; gap:7px; width:max-content; max-width:100%; margin:40px auto 0;
+  padding:8px 14px; border-radius:999px; text-decoration:none; color:#a9a2cf; font-size:12.5px; font-weight:500;
+  background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08)}
+.mini b{font-weight:600; color:#c9c3ea}
+.mini:active{opacity:.7}
+.btn--tcg .btn__txt small{font-size:12px; letter-spacing:.04em; white-space:nowrap}
+.btn--tcg .btn__txt small{font-size:11.5px}
+
+/* ---------- texto novo: provas do grupo ---------- */
+h1 em{display:block}
+.proof{margin-top:20px; text-align:center}
+.proof__t{display:block; font-size:11.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.proof__row{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:10px}
+.chip{padding:7px 12px; border-radius:999px; font-size:13px; font-weight:600; color:var(--ink);
+  background:rgba(155,116,255,.16); border:1px solid rgba(155,116,255,.38)}
+.chip b{color:var(--gold); font-weight:800}
+/* link do grupo geral: pequeno, mas visível (ícone do WhatsApp) */
+.mini{gap:9px; padding:7px 14px 7px 7px; color:#c3bde4; font-size:12.5px; background:rgba(34,179,94,.08); border:1px solid rgba(62,224,127,.28); text-align:left}
+.mini b{color:#fff}
+.mini__ico{flex:none; width:26px; height:26px; border-radius:50%; display:grid; place-items:center; background:#22b35e; box-shadow:0 0 0 3px rgba(34,179,94,.18)}
+/* ---------- textura: pokébolas bem discretas ---------- */
+body::after{content:""; position:fixed; inset:0; pointer-events:none; opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='2.4'%3E%3Ccircle cx='35' cy='35' r='20'/%3E%3Cpath d='M15 35h13M42 35h13'/%3E%3Ccircle cx='35' cy='35' r='6'/%3E%3Ccircle cx='105' cy='105' r='14'/%3E%3Cpath d='M91 105h9M110 105h9'/%3E%3Ccircle cx='105' cy='105' r='4.4'/%3E%3C/g%3E%3Cpath d='M104 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z M30 98l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z' fill='%23ffffff'/%3E%3C/svg%3E");
+  background-size:140px 140px;
+  -webkit-mask-image:radial-gradient(120% 90% at 50% 30%, #000 30%, transparent 85%); mask-image:radial-gradient(120% 90% at 50% 30%, #000 30%, transparent 85%)}
+main{z-index:1}
+.mini{white-space:nowrap; font-size:12px}
+
+/* ---------- v3: mais compacto (13/12) ---------- */
+.tcg-wrap{margin-top:74px}
+.peek{width:112px; right:14px; bottom:calc(100% - 34px)}
+
+/* ---------- v4: correções do revisor (13/12) ---------- */
+.brand__word,.brand__mark,.brand__tag{position:relative; z-index:2}
+.mini{white-space:normal}
+.warn{text-align:center}
+@media (max-width:380px){
+  .deco--l{height:82px; left:-14px}
+  .deco--r{width:92px; right:-22px}
+  .btn--tcg{padding:16px 14px 16px 12px; gap:10px}
+  .btn--tcg .btn__ico{width:60px; height:60px}
+  .btn--tcg .btn__txt b{font-size:21px; white-space:nowrap}
+  .btn--tcg .btn__txt small{font-size:10px; letter-spacing:.02em}
+  .btn--tcg .btn__go{width:34px; height:34px}
+  .mini{font-size:11.5px; padding:7px 12px 7px 7px}
+  .warn{font-size:13px}
+}
+@media (max-width:380px){.warn{font-size:12px; white-space:nowrap; padding:12px 10px}}
+
+/* v5: sem tagline e sem aviso; tudo mais para cima */
+h1{margin-top:22px}
+.mini{margin-top:30px}
+
+
+/* v7: produtos de TCG no lugar das cartas */
+.prods{margin:22px -20px 0; text-align:center}
+.prods__vp{overflow:hidden; padding:16px 0 18px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent); mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.prods__track{display:flex; align-items:center; width:max-content; animation:cards 64s linear infinite}
+.prods__track img{display:block; width:auto; margin-right:26px;
+  filter:drop-shadow(0 0 1px rgba(225,210,255,.55)) drop-shadow(0 0 14px rgba(150,110,255,.32)) drop-shadow(0 10px 14px rgba(0,0,0,.55))}
+@media (prefers-reduced-motion:reduce){.prods__track{animation:none}}
+@keyframes cards{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tcg-wrap{margin-top:56px}
+.prods__vp{padding:18px 0 26px}
+
+/* v8: botão do TCG na primeira tela */
+main{padding-top:max(18px, env(safe-area-inset-top))}
+.brand{gap:6px}
+.brand__mark{width:58px; height:58px}
+.brand__word{font-size:36px}
+h1{margin:12px 0 6px; font-size:30px}
+.lead{font-size:14.5px; line-height:1.4}
+.prods{margin-top:12px}
+.prods__vp{padding:10px 0 14px}
+.prods__track{--k:.66}
+.prods__track img{height:calc(var(--h) * var(--k) * 1px); margin-right:20px}
+.tcg-wrap{margin-top:40px}
+.peek{width:92px; bottom:calc(100% - 28px)}
+.deco{top:14px}
+.deco--l{height:84px; left:-2px}
+.deco--r{width:94px; right:-8px}
+@media (max-width:380px){.deco--l{height:74px; left:-12px}.deco--r{width:82px; right:-18px}}
